@@ -26,8 +26,8 @@ O **Data Warehouse E-Commerce** utiliza Scrapy para coletar dados de produtos de
 
 ```bash
 # Clonar
-git clone https://github.com/seu-usuario/03-data-warehouse-ecommerce.git
-cd 03-data-warehouse-ecommerce
+git clone https://github.com/DrkCde15/dw-ecommerce-scrapy.git
+cd dw-ecommerce-scrapy
 
 # Subir PostgreSQL
 podman-compose up -d
@@ -222,7 +222,7 @@ ITEM_PIPELINES = {
 ## 📁 Estrutura do Projeto
 
 ```
-03-data-warehouse-ecommerce/
+dw-ecommerce-scrapy/
 ├── 🐳 docker-compose.yml
 ├── 📄 requirements.txt
 ├── 📄 scrapy.cfg
